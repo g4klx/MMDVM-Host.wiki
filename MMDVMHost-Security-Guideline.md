@@ -6,5 +6,5 @@ Welcome to the MMDVMHost Security Guideline. At this WIKI-Pages you are learning
 
 As we are still living in a parted world of computer systems this subject would be divided into the two main environments, MMDVMHost-systems would be running on:
 
-* Securing a Linux-system
-* Securing a Windows-system
+* [Securing a Linux-system](https://github.com/g4klx/MMDVMHost/wiki/Securing-a-Linux-system)
+* [Securing a Windows-system](https://github.com/g4klx/MMDVMHost/wiki/Securing-a-Windows-system)
