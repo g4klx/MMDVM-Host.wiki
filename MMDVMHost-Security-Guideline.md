@@ -19,4 +19,4 @@ It is recommended to keep following principle of network security in mind:
 
 _Provide as much services as needed but with the less access rights as possible._ This means: From the place of view of a user from world wide web, your repeater should only be reachable on the ports necessary for correct function but not for more! 
 
-If you need access to remote desktops or somewhat else, think it over and try to provide them within a VPN (for example an [openvpn](https://openvpn.net/)-connection).
+If you need access to remote desktops or somewhat else, think it over and try to provide them within a VPN (for example an [openvpn](https://openvpn.net/)-connection) or through an SSH-tunnel.
